@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Victory Download Master</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header><img src="icons/32.png" alt="" width="24" height="24"><h1>Victory Download Master</h1></header>
+<p id="state" role="status">Looking for VDM...</p>
+<label><input type="checkbox" id="takeover" disabled> Take over downloads</label>
+<label><input type="checkbox" id="queuesembler" disabled> Queuesembler</label>
+<p id="keys" class="soft"></p>
+<button id="this" hidden>Send this file to VDM</button>
+<button id="pick" disabled>Build a queue on this page</button>
+<button id="open" class="grey">Open VDM</button>
+<p id="private" class="soft" hidden>Incognito downloads aren't caught yet. Turn on Allow in Incognito for this extension in chrome://extensions.</p>
+<h2>Latest downloads</h2>
+<ul id="trail"></ul>
+<p id="none" class="soft" hidden>Nothing yet.</p>
+<script src="popup.js"></script>
+</body>
+</html>

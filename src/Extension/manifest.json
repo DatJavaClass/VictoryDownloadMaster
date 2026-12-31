@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "Victory Download Master",
+  "version": "0.0.3",
+  "version_name": "Alpha 0.03 \"Testing\"",
+  "description": "Hands your downloads to VDM, the download manager on your PC.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAszIIPNLqcpcU5KibS04mW263hz3d6s2UbY7uy5/1EGbOpxtjvtq//sVBMlJqp3I05t8UW37HxyPlEz5f7hRZSYUkVYfXrMRGl0Jl0C9A4Dd/mJLH30y0H89jwGzxv3dL97CcGS+BHFL8QIhSa+rxdN0TlQnl06mJDPkyh+hZoFGFEaiJ4/QF4/AXhGYcjbI753rjsPl2dnb90gDk8s6JnWHwGLneBMi8V1cuZ5PuxtSAPnV6mpP/3Q6MD9Jub46Nv0nWJGkDzN640CAlqoX3yVsEEe8yeog48tgKSxYYWeBKnkdHlbg+K0RCtr47gMaTTcwR355GxDUQNjQNM992cwIDAQAB",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "permissions": [
+    "downloads", "downloads.ui",
+    "nativeMessaging",
+    "cookies",
+    "storage",
+    "scripting",
+    "webRequest",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "rules.js",
+        "keys.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
