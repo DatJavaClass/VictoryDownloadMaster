@@ -1,0 +1,22 @@
+<vdm:GlassWindow x:Class="VDM.App.EditFolderWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:vdm="clr-namespace:VDM.App" Width="560" SizeToContent="Height" ResizeMode="NoResize" WindowStartupLocation="CenterOwner">
+  <StackPanel Margin="28,8,28,26">
+    <TextBlock Text="Name" Style="{StaticResource Quiet}" Margin="0,0,0,6" />
+    <TextBox x:Name="Label" AutomationProperties.Name="Name" />
+    <TextBlock Text="File types" Style="{StaticResource Quiet}" Margin="0,16,0,6" />
+    <TextBox x:Name="Types" AutomationProperties.Name="File types" />
+    <TextBlock x:Name="Hint" Style="{StaticResource Note}" Margin="0,6,0,0" />
+    <StackPanel x:Name="Place" Margin="0,16,0,0">
+      <TextBlock Text="Location" Style="{StaticResource Quiet}" Margin="0,0,0,6" />
+      <DockPanel>
+        <Button DockPanel.Dock="Right" Content="Browse..." Style="{StaticResource GreyButton}" Margin="10,0,0,0" Click="Browse_Click" />
+        <TextBox x:Name="Spot" AutomationProperties.Name="Location" />
+      </DockPanel>
+      <TextBlock Style="{StaticResource Note}" Text="Leave it blank to keep it inside your download folder." Margin="0,6,0,0" />
+    </StackPanel>
+    <TextBlock x:Name="Trouble" Style="{StaticResource Note}" Foreground="#FFFFC38A" Margin="0,12,0,0" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+      <Button Content="OK" MinWidth="90" IsDefault="True" Click="Ok_Click" />
+      <Button Content="Cancel" Style="{StaticResource GreyButton}" IsCancel="True" Margin="10,0,0,0" />
+    </StackPanel>
+  </StackPanel>
+</vdm:GlassWindow>

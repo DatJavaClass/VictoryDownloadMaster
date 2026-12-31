@@ -1,0 +1,12 @@
+<vdm:GlassWindow x:Class="VDM.App.ExtensionWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:vdm="clr-namespace:VDM.App" Title="Add VDM to your browser" Width="620" SizeToContent="Height" ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
+  <StackPanel Margin="28,8,28,26">
+    <TextBlock TextWrapping="Wrap" Text="Chrome won't let a program add an extension for you, so this part takes two minutes of your time." Margin="0,0,0,18" />
+    <DockPanel Margin="0,0,0,14"><Button DockPanel.Dock="Right" x:Name="CopyPage" Content="Copy address" Style="{StaticResource GreyButton}" VerticalAlignment="Center" MinWidth="130" Margin="14,0,0,0" Click="Page_Click" /><TextBlock VerticalAlignment="Center" TextWrapping="Wrap" Text="1.  Open Chrome, paste chrome://extensions in the address bar and press Enter. In Edge it's edge://extensions." /></DockPanel>
+    <TextBlock TextWrapping="Wrap" Text="2.  Turn on Developer mode. It's a switch on the extensions page, top right in Chrome." Margin="0,0,0,14" />
+    <TextBlock TextWrapping="Wrap" Text="3.  Press Load unpacked." Margin="0,0,0,14" />
+    <DockPanel Margin="0,0,0,18"><Button DockPanel.Dock="Right" x:Name="CopyFolder" Content="Copy folder" Style="{StaticResource GreyButton}" VerticalAlignment="Center" MinWidth="130" Margin="14,0,0,0" Click="Folder_Click" /><TextBlock VerticalAlignment="Center" TextWrapping="Wrap" Text="4.  Paste the folder into the Folder box and press Select Folder." /></DockPanel>
+    <TextBlock x:Name="State" TextWrapping="Wrap" FontWeight="SemiBold" AutomationProperties.LiveSetting="Polite" Margin="0,0,0,6" />
+    <TextBlock Style="{StaticResource Note}" Text="Keep the VDM folder where it is. The browser reads the extension from there each time it starts. You can come back here from Settings, under Browser Tools." Margin="0,0,0,18" />
+    <DockPanel LastChildFill="False"><Button Content="Full guide on GitHub" Style="{StaticResource GreyButton}" ToolTip="Opens the VDM page in your browser" Click="Guide_Click" /><Button x:Name="DoneKey" DockPanel.Dock="Right" Content="Later" Style="{StaticResource GreyButton}" MinWidth="110" IsCancel="True" Click="Done_Click" /></DockPanel>
+  </StackPanel>
+</vdm:GlassWindow>
