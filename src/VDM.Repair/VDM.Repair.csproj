@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework> <!-- works when VDM doesn't -->
+    <UseWPF>true</UseWPF>
+    <AssemblyName>VDM Repair</AssemblyName>
+    <AssemblyTitle>VDM Repair</AssemblyTitle>
+    <RootNamespace>VDM.Repair</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <ApplicationIcon>../VDM.App/Assets/VDM.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Shared/BrowserTie.cs;../Shared/Home.cs;../Shared/Look.cs" />
+    <Resource Include="../VDM.App/Assets/VDM.ico" Link="VDM.ico" />
+  </ItemGroup>
+</Project>
