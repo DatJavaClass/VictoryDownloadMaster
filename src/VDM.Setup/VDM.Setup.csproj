@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework> <!-- ships with Windows -->
+    <UseWPF>true</UseWPF>
+    <AssemblyName>VDM Setup</AssemblyName>
+    <AssemblyTitle>VDM Setup</AssemblyTitle>
+    <RootNamespace>VDM.Setup</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <ApplicationIcon>../VDM.App/Assets/VDM.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="Microsoft.CSharp" />
+    <Compile Include="../Shared/BrowserTie.cs;../Shared/Home.cs;../Shared/Look.cs" />
+    <Resource Include="../VDM.App/Assets/VDM.ico" Link="VDM.ico" />
+    <EmbeddedResource Include="$(Cargo)" LogicalName="cargo.zip" Condition="'$(Cargo)' != ''" /> <!-- Build.ps1 passes this -->
+  </ItemGroup>
+</Project>
