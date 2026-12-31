@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="src/VDM.Engine/VDM.Engine.csproj" />
+  <Project Path="src/VDM.App/VDM.App.csproj" />
+  <Project Path="src/VDM.Link/VDM.Link.csproj" />
+  <Project Path="src/VDM.Repair/VDM.Repair.csproj" />
+  <Project Path="src/VDM.Setup/VDM.Setup.csproj" />
+  <Project Path="tests/VDM.Tests/VDM.Tests.csproj" />
+</Solution>

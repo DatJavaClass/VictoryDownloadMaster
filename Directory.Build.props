@@ -1,0 +1,18 @@
+<Project>
+  <PropertyGroup>
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+    <ArtifactsPath>$([System.IO.Path]::GetTempPath())VDM-build</ArtifactsPath> <!-- keeps the source folder clean -->
+    <Version>0.0.3</Version> <!-- must match the extension manifest -->
+    <InformationalVersion>Alpha 0.03 "Testing"</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Copyright>Copyright (c) 2026 DatJavaClass</Copyright>
+    <Company>VDM</Company>
+    <Authors>VDM</Authors>
+    <Product>Victory Download Master</Product>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <PathMap>$(MSBuildThisFileDirectory)=/vdm/</PathMap> <!-- no home folder in binaries -->
+  </PropertyGroup>
+</Project>

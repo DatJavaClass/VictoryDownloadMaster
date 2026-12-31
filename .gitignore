@@ -1,0 +1,8 @@
+Build/
+bin/
+obj/
+.vs/
+*.user
+cargo.zip
+*.pem
+Thumbs.db
